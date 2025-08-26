@@ -32,6 +32,11 @@
         }
 
         .c {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            gap: 60px;
+
             grid-column-start: 3;
             grid-row-start: 2;
             grid-column: span 10 / span 10;
@@ -42,7 +47,11 @@
             color: white;
         }
 
-        @media (min-width: 1159px) and (max-width: 1263px) {
+        .video {
+            background-color: rgb(16, 65, 2);
+        }
+
+        @media (max-width: 1263px) {
 
             .a {
                 grid-column: span 1 / span 1;
@@ -55,6 +64,11 @@
             }
 
             .c {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(2, 1fr);
+                gap: 30px;
+
                 grid-column-start: 2;
                 grid-row-start: 2;
                 grid-column: span 11 / span 11;
@@ -62,7 +76,7 @@
             }
         }
 
-        @media (min-width: 777px) and (max-width: 1158px) {
+        @media (max-width: 1158px) {
 
             .a {
                 grid-column: span 1 / span 1;
@@ -75,6 +89,11 @@
             }
 
             .c {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(2, 1fr);
+                gap: 30px;
+
                 grid-column-start: 2;
                 grid-row-start: 2;
                 grid-column: span 11 / span 11;
@@ -83,6 +102,10 @@
         }
 
         @media (max-width: 766px) {
+            .container{
+                grid-template-columns: repeat(1, 1fr);
+                grid-template-rows: repeat(1, 1fr);
+            }
 
             .a {
                 display: none;
@@ -94,11 +117,20 @@
             }
 
             .c {
+                display: grid;
+                grid-template-columns: repeat(1, 1fr);
+                grid-template-rows: repeat(6, 1fr);
+                gap: 40px;
+
                 grid-column-start: 1;
-                grid-row-start: 2;
                 grid-row: span 7 / span 7;
                 grid-column: span 12 / span 12;
             }
+
+            .video {
+                height: 400px;
+            }
+            
         }
     </style>
 </head>
@@ -114,8 +146,24 @@
             <h2>Buscador</h2>
         </header>
         <section class="c">
-            <h1>C</h1>
-            <h2>Contenido</h2>
+            <div class="video">
+                Video 1
+            </div>
+            <div class="video">
+                Video 2
+            </div>
+            <div class="video">
+                Video 3
+            </div>
+            <div class="video">
+                Video 4
+            </div>
+            <div class="video">
+                Video 5
+            </div>
+            <div class="video">
+                Video 6
+            </div>
         </section>
     </div>
 
