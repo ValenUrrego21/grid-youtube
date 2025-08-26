@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Youtube</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-template-rows: repeat(8, 1fr);
+            gap: 8px;
+        }
+
+        .a {
+            grid-column: span 2 / span 2;
+            grid-row: span 8 / span 8;
+            background-color: rgb(136, 0, 0);
+            height: 100%;
+            text-align: center;
+            color: white;
+        }
+
+        .b {
+            grid-column-start: 3;
+            grid-column: span 10 / span 10;
+            background-color: rgb(68, 68, 68);
+            height: 110px;
+            text-align: center;
+            color: white;
+        }
+
+        .c {
+            grid-column-start: 3;
+            grid-row-start: 2;
+            grid-column: span 10 / span 10;
+            grid-row: span 7 / span 7;
+            background-color: rgb(130, 129, 131);
+            height: 100%;
+            text-align: center;
+            color: white;
+        }
+
+        @media (min-width: 1159px) and (max-width: 1263px) {
+
+            .a {
+                grid-column: span 1 / span 1;
+                grid-row: span 8 / span 8;
+            }
+
+            .b {
+                grid-column-start: 2;
+                grid-column: span 11 / span 11;
+            }
+
+            .c {
+                grid-column-start: 2;
+                grid-row-start: 2;
+                grid-column: span 11 / span 11;
+                grid-row: span 7 / span 7;
+            }
+        }
+
+        @media (min-width: 777px) and (max-width: 1158px) {
+
+            .a {
+                grid-column: span 1 / span 1;
+                grid-row: span 8 / span 8;
+            }
+
+            .b {
+                grid-column-start: 2;
+                grid-column: span 11 / span 11;
+            }
+
+            .c {
+                grid-column-start: 2;
+                grid-row-start: 2;
+                grid-column: span 11 / span 11;
+                grid-row: span 7 / span 7;
+            }
+        }
+
+        @media (max-width: 766px) {
+
+            .a {
+                display: none;
+            }
+
+            .b {
+                grid-column-start: 1;
+                grid-column: span 12 / span 12;
+            }
+
+            .c {
+                grid-column-start: 1;
+                grid-row-start: 2;
+                grid-row: span 7 / span 7;
+                grid-column: span 12 / span 12;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="a">
+            <h1>A</h1>
+            <h2>Youtube</h2>
+        </nav>
+        <header class="b">
+            <h1>B</h1>
+            <h2>Buscador</h2>
+        </header>
+        <section class="c">
+            <h1>C</h1>
+            <h2>Contenido</h2>
+        </section>
+    </div>
+
+</body>
+
+</html>
